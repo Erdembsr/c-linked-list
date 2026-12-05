@@ -1,0 +1,6 @@
+*.exe
+*.o
+linked_list
+*.dev
+*.layout
+*.win
